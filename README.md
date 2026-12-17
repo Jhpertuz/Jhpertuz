@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Jorge Hernández
 
-### Ingeniero de Sistemas en formación | Software Engineering | Backend & Software Architecture
+### Ingeniero de Sistemas en formación | Software Engineer | Backend & Software Architecture
 
 Soy desarrollador de software con experiencia práctica en el diseño, construcción y evolución de soluciones tecnológicas. Mi enfoque principal está en la ingeniería backend, arquitectura de software y construcción de sistemas mantenibles, seguros y bien estructurados.
 
@@ -12,93 +12,91 @@ He trabajado en proyectos de desarrollo web, digitalización de procesos institu
 
 ## 🧠 Áreas de conocimiento
 
-| Área                   | Enfoque                                                            |
-| ---------------------- | ------------------------------------------------------------------ |
-| Backend Engineering    | APIs REST, servicios, autenticación y persistencia.                |
-| Software Architecture  | Modularidad, separación de responsabilidades y diseño de sistemas. |
-| Cybersecurity          | Desarrollo seguro, control de acceso y seguridad de aplicaciones.  |
-| Cloud & Infrastructure | Docker, virtualización, Terraform y fundamentos cloud.             |
-| Software Engineering   | Clean Code, testing, QA, Git y documentación técnica.              |
-| AI Engineering         | Orquestación de agentes y automatización de workflows.             |
+| Área | Enfoque |
+|---|---|
+| Backend Engineering | APIs REST, servicios, autenticación y persistencia. |
+| Software Architecture | Modularidad, separación de responsabilidades y diseño de sistemas. |
+| Cybersecurity | Desarrollo seguro, control de acceso y seguridad de aplicaciones. |
+| Cloud & Infrastructure | Docker, virtualización, Terraform y fundamentos cloud. |
+| Software Engineering | Clean Code, testing, QA, Git y documentación técnica. |
+| AI Engineering | Orquestación de agentes y automatización de workflows. |
 
 ---
 
 ## 🛠️ Stack tecnológico
 
-### Backend & Lenguajes de programación
+### Backend y lenguajes de programación
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,nodejs,express,python](https://skillicons.dev/icons?i=js,ts,nodejs,express,python)" alt="JavaScript, TypeScript, Node.js, Express y Python" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,python" alt="JavaScript, TypeScript, Node.js, Express y Python" />
+</p>
 
 **Tecnologías:** JavaScript, TypeScript, Node.js, Express.js, Python y Flask.
 
-### Frontend & Desarrollo móvil
+### Frontend y desarrollo móvil
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,redux,nextjs,vite,tailwind,flutter](https://skillicons.dev/icons?i=react,redux,nextjs,vite,tailwind,flutter)" alt="React, Redux, Next.js, Vite, Tailwind y Flutter" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,redux,nextjs,vite,tailwind,flutter" alt="React, Redux, Next.js, Vite, Tailwind y Flutter" />
+</p>
 
 **Tecnologías:** React, React Native, Redux Toolkit, RTK Query, Next.js, Vite, Tailwind CSS y Flutter.
 
 ### Bases de datos
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite](https://skillicons.dev/icons?i=postgres,mysql,sqlite)" alt="PostgreSQL, MySQL y SQLite" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="PostgreSQL, MySQL y SQLite" />
+</p>
 
 **Tecnologías:** PostgreSQL, MySQL, SQLite y Sequelize ORM.
 
 ### Infraestructura, virtualización y Cloud
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,terraform,linux,aws,azure](https://skillicons.dev/icons?i=docker,terraform,linux,aws,azure)" alt="Docker, Terraform, Linux, AWS y Azure" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,terraform,linux,aws,azure" alt="Docker, Terraform, Linux, AWS y Azure" />
+</p>
 
-**Tecnologías y entornos:**
-
-- Docker y administración de contenedores.
+- Docker y Docker Compose.
 - Máquinas virtuales y virtualización.
-- Terraform e Infrastructure as Code.
+- Terraform e infraestructura como código.
 - Microsoft Azure y Amazon Web Services.
-- Configuración de entornos de desarrollo y despliegue.
-- Administración básica de infraestructura Linux.
+- Configuración de entornos y despliegues.
+- Administración de infraestructura Linux.
 
 ### Herramientas de desarrollo
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" alt="Git, GitHub, VS Code y Figma" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code y Figma" />
+</p>
 
 ---
 
 ## 🔐 Ciberseguridad y desarrollo seguro
 
-La seguridad es una dimensión que considero fundamental en la ingeniería de software. Me interesa desarrollar sistemas teniendo en cuenta los riesgos, la protección de los datos y la reducción de superficies de ataque desde las primeras etapas del desarrollo.
+La seguridad es una dimensión fundamental de mi enfoque de ingeniería. Me interesa construir sistemas teniendo en cuenta los riesgos, la protección de los datos y la reducción de superficies de ataque.
 
 Mis áreas de trabajo incluyen:
 
-- Diseño de mecanismos de autenticación y autorización.
-- JWT, gestión segura de sesiones y autenticación de dos factores (2FA).
+- Autenticación y autorización.
+- JWT, gestión de sesiones y autenticación de dos factores (2FA).
 - Control de acceso basado en roles (RBAC).
 - Validación de entradas y protección de endpoints.
 - Gestión de variables de entorno y secretos.
 - Seguridad en APIs y servicios backend.
-- Configuración segura de infraestructura y servicios.
-- Revisión de código, pruebas y validación de implementaciones.
-- Aplicación de buenas prácticas de desarrollo seguro.
+- Configuración segura de infraestructura.
+- Revisión de código y validación de implementaciones.
+- Buenas prácticas de desarrollo seguro.
 
 ---
 
 ## 🏗️ Buenas prácticas de ingeniería
 
-No considero que desarrollar software sea únicamente implementar funcionalidades. También es importante mantener un código comprensible, facilitar su evolución y garantizar que los cambios no comprometan el funcionamiento del sistema.
+Considero que desarrollar software no consiste únicamente en implementar funcionalidades. También implica construir código comprensible, facilitar su evolución y garantizar la calidad de las soluciones.
 
 Trabajo con principios y prácticas como:
 
 - Clean Code y código mantenible.
 - Separación de responsabilidades y modularidad.
-- SOLID y diseño orientado a responsabilidades.
+- Principios SOLID.
 - Arquitectura por capas y organización de servicios.
 - Control de versiones mediante Git.
 - Documentación técnica y contratos de API.
@@ -113,7 +111,7 @@ Trabajo con principios y prácticas como:
 
 Tengo especial interés en comprender cómo se construyen, despliegan y administran los entornos donde funcionan las aplicaciones.
 
-He trabajado y sigo profundizando en tecnologías relacionadas con:
+Trabajo y profundizo en:
 
 - Docker y Docker Compose.
 - Máquinas virtuales (VM).
@@ -121,15 +119,15 @@ He trabajado y sigo profundizando en tecnologías relacionadas con:
 - Fundamentos de AWS y Microsoft Azure.
 - Administración de entornos Linux.
 - Despliegue de aplicaciones y servicios.
-- Configuración de redes y servicios de infraestructura.
+- Configuración de redes e infraestructura.
 
 ---
 
 ## 🤖 Inteligencia artificial y orquestación de agentes
 
-Esta es una línea de exploración independiente de mi perfil principal de ingeniería de software.
+Esta es una línea de trabajo independiente de mi perfil principal de ingeniería de software.
 
-Estoy trabajando en la construcción de entornos de desarrollo asistidos por IA que van más allá de la generación de código. Mi interés está en diseñar procesos donde agentes especializados colaboren bajo una estructura de orquestación, con responsabilidades, instrucciones y mecanismos de validación definidos.
+Estoy explorando cómo llevar la IA más allá de la generación de código, construyendo entornos de desarrollo donde agentes especializados colaboran bajo una estructura de orquestación, con responsabilidades, instrucciones y mecanismos de validación definidos.
 
 **Áreas de trabajo:**
 
@@ -181,22 +179,22 @@ Experiencia en el desarrollo de aplicaciones para gestión de información, admi
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 Estadísticas de GitHub
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=jhpertuz&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=jhpertuz\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="Estadísticas de GitHub" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jhpertuz&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jhpertuz\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Lenguajes más utilizados" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jhpertuz&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jhpertuz&layout=compact&theme=github_dark&hide_border=true" alt="Lenguajes más utilizados" />
+</p>
 
 ---
 
 ## 🌐 Conectemos
 
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/jorgeahpertuz](https://linkedin.com/in/jorgeahpertuz)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Perfil_profesional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Perfil_profesional-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://linkedin.com/in/jorgeahpertuz" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil_profesional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
@@ -206,8 +204,10 @@ I am a Systems Engineering student and software developer focused on backend eng
 
 I enjoy designing and building software solutions with an emphasis on maintainability, security, scalability and engineering best practices.
 
-Beyond traditional software development, I am exploring AI-driven engineering workflows, multi-agent orchestration and automation as independent areas of interest.
+Beyond traditional software development, I explore AI-driven engineering workflows, multi-agent orchestration and automation as independent areas of interest.
 
 My goal is to keep growing as a software engineer, combining software development, architecture, infrastructure and security to build reliable solutions for real-world problems.
 
-\<p align="center">   \<i>Building software with engineering principles, securing systems and exploring new possibilities through AI.\</i> \</p>
+<p align="center">
+  <i>Building software with engineering principles, securing systems and exploring new possibilities through AI.</i>
+</p>
