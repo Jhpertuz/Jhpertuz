@@ -1,32 +1,172 @@
-<h1 align="center">Bienvenidos 👋, Yo soy Jorge Hernandez</h1>
-<h3 align="center"> Desarrollador Full Stack con enfoque en Desarrollo Backend.</h3>
-<hr>
-<h2>📄 ¿Quién soy? 📄</h2>
-<p>Soy un Desarrollador Full Stack con una sólida capacidad para trabajar en equipo y materializar proyectos web con una actitud excepcional.</p>
-<hr>
+# 👋 Hi, I'm Jorge Hernández
 
-<hr>
-<h2>📌 ¿Por qué yo? 📌</h2>
-<p>Al elegirme, obtendrás mucho más que excelentes habilidades técnicas. Serás acompañado por un desarrollador con un destacado liderazgo, capacidad para el trabajo en equipo, resolución de problemas, y, sobre todo, una fuerte determinación para aprender y colaborar en la consecución de los objetivos del equipo con excelencia.</p>
-<hr>
-<hr>
-<h2>🚀 Experiencia 🚀</h2>
-<p>Mi experiencia académica más sobresaliente se sitúa en el presente año, cuando asumí el rol de estudiante de Desarrollo Full Stack en Henry. Durante este periodo, adquirí nuevas metodologías y buenas prácticas, y consolidé mis conocimientos en Back-end y Front-end. También, perfeccioné mi dominio de JavaScript, incluyendo sus librerías y frameworks.
+### Software Engineer | Backend Engineering | Software Architecture | Cybersecurity
 
-Una de las experiencias más relevantes en mi recorrido fue liderar la creación de un Marketplace, cuyo propósito era democratizar el comercio minorista en municipios de Colombia con acceso limitado. En este proyecto, me desempeñé en el área de desarrollo Back-End, donde implementé sólidas prácticas para la creación de nuestra REST API.</p>
-<hr>
-<hr>
-<h2>📖 Inglés 📖</h2>
-<p>Actualmente, mi dominio del inglés se sitúa en el nivel B2 (UPPER INTERMEDIATE). Sin embargo, no dejo de esforzarme día a día con el firme propósito de elevarlo al siguiente nivel, y para lograrlo, cuento con el apoyo de la plataforma Edutin Academy.</p>
-<hr>
+I am a Systems Engineering student and software developer focused on building reliable, maintainable and secure software solutions.
 
+My interests and experience span backend development, software architecture, database design, infrastructure management and cybersecurity. I enjoy understanding systems beyond their code: how they are structured, how their components interact, how they are deployed and how they can be made more secure.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/jorgeahpertuz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jorgeahpertuz" height="30" width="40" /></a>
-</p>
+I also explore AI-assisted engineering as an independent area of development, focusing on agent orchestration, specialized agents and automated software engineering workflows.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=jhpertuz&show_icons=true&locale=en&layout=compact" alt="jhpertuz" /></p>
+## 🧩 Core Engineering Areas
+
+- **Backend Engineering:** REST API design, service architecture, authentication, authorization and database management.
+- **Software Architecture:** modular design, separation of concerns, maintainability, system integration and technical documentation.
+- **Cybersecurity:** secure software development practices, authentication security, access control, application security and attack surface awareness.
+- **Cloud & Infrastructure:** containerization, virtualization, infrastructure automation and cloud platform fundamentals.
+- **Engineering Practices:** clean code, Git workflows, testing, QA, code reviews, technical planning and documentation.
+
+## 🛠️ Technology Stack
+
+### Backend & Programming
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,nodejs,express,python,flask](https://skillicons.dev/icons?i=js,ts,nodejs,express,python,flask)" />
+\</p>
+
+### Frontend & Mobile
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,redux,tailwind,vite,nextjs,flutter](https://skillicons.dev/icons?i=react,redux,tailwind,vite,nextjs,flutter)" />
+\</p>
+
+### Databases & Data Management
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite](https://skillicons.dev/icons?i=postgres,mysql,sqlite)" />
+\</p>
+
+### Infrastructure & Cloud
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,terraform,linux,aws,azure](https://skillicons.dev/icons?i=docker,terraform,linux,aws,azure)" />
+\</p>
+
+Virtual Machines · Containerization · Infrastructure as Code · Cloud Fundamentals
+
+### Development & Engineering Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" />
+\</p>
+
+## 🔐 Cybersecurity & Secure Development
+
+Security is an important part of how I approach software engineering.
+
+I am interested in building applications with security considerations integrated throughout their development lifecycle.
+
+My areas of focus include:
+
+- Authentication and authorization mechanisms.
+- JWT, secure session management and 2FA.
+- Role-Based Access Control (RBAC).
+- Secure API design and input validation.
+- Environment variables and secrets management.
+- Application security and attack surface reduction.
+- Security-conscious infrastructure configuration.
+- Software quality, testing and code review.
+
+## ☁️ Cloud & Infrastructure Engineering
+
+I work with infrastructure technologies and explore how software systems are deployed, managed and maintained.
+
+My technical experience and learning areas include:
+
+- Docker and containerized application environments.
+- Virtual machines and virtualization.
+- Terraform and Infrastructure as Code.
+- AWS and Microsoft Azure fundamentals.
+- Backend and database deployment environments.
+- Infrastructure configuration and environment management.
+
+## 🤖 AI Engineering & Agent Orchestration
+
+Beyond traditional software development, I am exploring how AI can become part of structured engineering workflows.
+
+My current work focuses on designing and coordinating multi-agent development environments, where specialized agents collaborate under an orchestrator with defined responsibilities, technical guidelines and validation processes.
+
+**Areas of exploration:**
+
+- AI agent orchestration and multi-agent workflows.
+- Claude Code and specialized development agents.
+- Custom Agent Skills and reusable engineering instructions.
+- Parallel task execution and delegation.
+- Requirements analysis and technical planning.
+- Automated code review and QA workflows.
+- Context engineering and workflow standardization.
+- Human-in-the-loop engineering and validation.
+
+My goal is to build development workflows that improve productivity while preserving engineering standards, traceability and software quality.
+
+## 🚀 Featured Projects
+
+### SIADEP — Asset Inventory & Traceability System
+
+An institutional software solution focused on digitizing asset registration, inventory management and operational traceability.
+
+Working on backend architecture, database persistence, frontend-backend integration, security considerations and business process modeling.
+
+**Stack:** Python · Flask · PostgreSQL · React · TypeScript · Docker
+
+### Moru — Marketplace
+
+A marketplace project designed to connect small retailers with consumers, particularly in Colombian municipalities with limited access to digital commerce solutions.
+
+Worked primarily on backend development and REST API implementation.
+
+**Stack:** Node.js · Express · PostgreSQL · React
+
+### Management & Administrative Applications
+
+Experience building applications for information management, administrative processes, user management and workflow digitalization.
+
+---
+
+## 🎓 Education & Certifications
+
+- **Systems Engineering** — Universidad Tecnológica de Bolívar.
+- **Cloud Architecture — Basic Level** — 159 hours (2025).
+- **Full Stack Web Development** — Henry Bootcamp (800 hours, 2023).
+- **English Proficiency** — B2 Upper Intermediate (EF SET).
+
+## 📊 GitHub Overview
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=jhpertuz&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=jhpertuz\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jhpertuz&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jhpertuz\&layout=compact\&theme=github_dark\&hide_border=true)" /> \</p>
+
+---
+
+## 🇨🇴 Sobre mí (Español)
+
+Soy estudiante de Ingeniería de Sistemas y desarrollador de software con experiencia práctica en la construcción de soluciones tecnológicas.
+
+Mi enfoque principal está en la ingeniería backend, arquitectura de software, ciberseguridad e infraestructura. Me interesa construir sistemas mantenibles, seguros y bien estructurados, aplicando buenas prácticas de desarrollo y criterios de ingeniería.
+
+También trabajo en la exploración de inteligencia artificial aplicada al desarrollo de software, especialmente en la orquestación de agentes especializados, creación de skills y automatización de procesos de ingeniería.
+
+**Mis principales áreas de interés:**
+
+- Ingeniería backend y diseño de sistemas.
+- Arquitectura de software y bases de datos.
+- Ciberseguridad y desarrollo seguro.
+- Docker, Terraform, virtualización y cloud.
+- Automatización y buenas prácticas de ingeniería.
+- Orquestación de agentes y workflows con IA.
+
+Mi objetivo es seguir evolucionando como ingeniero de software, construyendo soluciones reales y desarrollando una visión integral que conecte código, arquitectura, infraestructura y seguridad.
+
+---
+
+## 🌐 Let's Connect
+
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/jorgeahpertuz](https://linkedin.com/in/jorgeahpertuz)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Engineering software. Securing systems. Exploring the future of AI-assisted development.\</i>
+\</p>
